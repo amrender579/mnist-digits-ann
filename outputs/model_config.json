@@ -1,0 +1,103 @@
+{
+  "name": "ANN_MNIST",
+  "architecture": "Input(784) \u2192 Dense(128, ReLU) \u2192 Dense(64, ReLU) \u2192 Dense(64, ReLU) \u2192 Dense(32, ReLU) \u2192 Dense(10, Softmax)",
+  "total_params": 116458,
+  "learning_rate": 0.0001,
+  "batch_size": 32,
+  "epochs_trained": 37,
+  "max_epochs": 50,
+  "optimizer": "Adam",
+  "loss_function": "Categorical Crossentropy",
+  "dropout_rates": [
+    0.2,
+    0.2,
+    0.2,
+    0.15
+  ],
+  "batch_normalization": true,
+  "layer_details": [
+    {
+      "name": "hidden1",
+      "type": "Dense",
+      "output_shape": "N/A",
+      "params": 100480,
+      "activation": "relu"
+    },
+    {
+      "name": "bn1",
+      "type": "BatchNormalization",
+      "output_shape": "N/A",
+      "params": 512
+    },
+    {
+      "name": "dropout1",
+      "type": "Dropout",
+      "output_shape": "N/A",
+      "params": 0
+    },
+    {
+      "name": "hidden2",
+      "type": "Dense",
+      "output_shape": "N/A",
+      "params": 8256,
+      "activation": "relu"
+    },
+    {
+      "name": "bn2",
+      "type": "BatchNormalization",
+      "output_shape": "N/A",
+      "params": 256
+    },
+    {
+      "name": "dropout2",
+      "type": "Dropout",
+      "output_shape": "N/A",
+      "params": 0
+    },
+    {
+      "name": "hidden3",
+      "type": "Dense",
+      "output_shape": "N/A",
+      "params": 4160,
+      "activation": "relu"
+    },
+    {
+      "name": "bn3",
+      "type": "BatchNormalization",
+      "output_shape": "N/A",
+      "params": 256
+    },
+    {
+      "name": "dropout3",
+      "type": "Dropout",
+      "output_shape": "N/A",
+      "params": 0
+    },
+    {
+      "name": "hidden4",
+      "type": "Dense",
+      "output_shape": "N/A",
+      "params": 2080,
+      "activation": "relu"
+    },
+    {
+      "name": "bn4",
+      "type": "BatchNormalization",
+      "output_shape": "N/A",
+      "params": 128
+    },
+    {
+      "name": "dropout4",
+      "type": "Dropout",
+      "output_shape": "N/A",
+      "params": 0
+    },
+    {
+      "name": "output",
+      "type": "Dense",
+      "output_shape": "N/A",
+      "params": 330,
+      "activation": "softmax"
+    }
+  ]
+}
